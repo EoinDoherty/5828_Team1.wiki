@@ -5,4 +5,4 @@
 >> b. Janani will be working on full-stack development.<br>
 >> c. Eoin will be working on DevOps.<br>
 >> d. Akash will be working on the frontend.<br>
-> 3. Each team member will be working on their individual component and would also be assisting others with their work.
+> 3. During each iteration, each team member will be working on their individual component and would also be assisting others with their work.
