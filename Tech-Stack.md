@@ -1,4 +1,4 @@
-# What technologies are We using? 
+# What technologies are we using? 
 
 ## The tech stack for our project is as follows:- 
 
