@@ -1,1 +1,1 @@
-_How are you deploying your system?_
+## _Our Deployment Stratergy_
