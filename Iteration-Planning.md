@@ -6,4 +6,5 @@ Projected Velocity: 20
 
 Actual velocity: 28
 
+Required number of iterations : 6
 [Burn down chart](#)
