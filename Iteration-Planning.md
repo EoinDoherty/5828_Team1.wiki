@@ -2,13 +2,24 @@ This page contains planning details and iteration retrospectives for each week.
 
 For each (weekly) iteration, we would like to have a velocity of 20. We estimate that we could finish the project in 6 iterations given this weekly velocity. The projected velocity of each iteration depends on the velocity of the previous iteration.
 
-## Iteration 3
+## Iteration 2
 
 Projected Velocity: 20
 
-Actual velocity: 28
+Actual velocity: 23
 
-Required number of iterations : 6
+Required number of iterations: 6
 
+![Iteration 2 burndown chart](https://i.imgur.com/okh1b13.png)
+
+## Iteration 3
+
+NOTE: This iteration includes spring break.
+
+Projected Velocity: 23
+
+Actual Velocity: ???
+
+Required number of iterations: ???
 
 [Burn down chart](#)
