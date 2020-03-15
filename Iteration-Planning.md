@@ -2,8 +2,8 @@ This page contains planning details and iteration retrospectives for each week.
 
 ## Iteration 3
 
-Projected Velocity: ???
+Projected Velocity: 20
 
-Actual velocity: ??? 
+Actual velocity: 28
 
 [Burn down chart](#)
