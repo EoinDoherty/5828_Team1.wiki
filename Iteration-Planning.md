@@ -18,8 +18,18 @@ NOTE: This iteration includes spring break.
 
 Projected Velocity: 23
 
+Actual Velocity: 8
+
+Required number of iterations: 6
+
+![Iteration 3 burndown chart](https://i.imgur.com/5VU55vM.png)
+
+## Iteration 4
+
+Projected Velocity: 8
+
 Actual Velocity: ???
 
 Required number of iterations: ???
 
-[Burn down chart](#)
+![Iteration 4 burndown chart](#)
