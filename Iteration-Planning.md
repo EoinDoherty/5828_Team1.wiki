@@ -6,7 +6,7 @@ Contributors should run both test suites before pushing their code. Once code is
 
 ## All Iterations
 
-![Project burndown chart](https://i.imgur.com/zskSU7j.png)
+![Project burndown chart](https://i.imgur.com/bWyapcP.png)
 
 For each (weekly) iteration, we would like to have a velocity of 20. We estimate that we could finish the project in 6 iterations given this weekly velocity. The projected velocity of each iteration depends on the velocity of the previous iteration.
 
@@ -40,10 +40,10 @@ Required number of iterations: 6
 
 Projected Velocity: 8
 
-Actual Velocity: ???
+Actual Velocity: 12
 
-Required number of iterations: ???
+Required number of iterations: 5
 
-![Iteration 4 burndown chart](#)
+![Iteration 4 burndown chart](https://i.imgur.com/eoXZXm8.png)
 
 **Progress:** We are still setting up the frontend, so all of our tests cover our backend code. We currently have 5 test files all relating to authentication. Our frontend is a single page react app, so we will set up a node.js based testing workflow for some of the more complicated components. Currently, our frontend is made up of react templates; we will swap out these templates with our own code as we progress. We have restructured our project to decouple the frontend from the backend. The frontend will only interact with the backend through a REST API. Authentication will have to be rewritten to accommodate this. All tests are passing.
