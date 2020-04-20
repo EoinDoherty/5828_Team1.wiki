@@ -6,7 +6,7 @@ Contributors should run both test suites before pushing their code. Once code is
 
 ## All Iterations
 
-![Project burndown chart](https://i.imgur.com/nzBk3T1.png)
+![Project burndown chart](https://i.imgur.com/NmBJF0a.png)
 
 For each (weekly) iteration, we would like to have a velocity of 20. We estimate that we could finish the project in 6 iterations given this weekly velocity. The projected velocity of each iteration depends on the velocity of the previous iteration.
 
@@ -59,3 +59,15 @@ Required number of iterations: 4
 ![Iteration 5 burndown chart](https://i.imgur.com/tbChaM4.png)
 
 **Progress:** The backend has been converted mostly to a REST server. Authentication uses JWT tokens, and our app engine serves a single page react app by default. We have also set up a basic ELK log monitoring stack. Existing login tests have been refactored to test the JWT architecture, but no new tests have been written for front or back end. All tests are passing.
+
+## Iteration 6
+
+Projected Velocity: 8
+
+Actual Velocity: 7
+
+Required number of iterations: 3
+
+![Iteration 6 burndown chart](https://i.imgur.com/J7UiVst.png)
+
+**Progress:** The backend now has endpoints for creating, reading, updating, and deleting user created posts. The frontend has some basic functionality to support this. After logging in, the user will be directed to a home page which shows their posts and gives them the option of editing a post or creating a new one. Either option opens a simple text editor which can be used to view or edit a post. Right now, posts are plain text only, but we are working on incorporating images. Python tests were added for post CRUD operations. All tests are passing.
