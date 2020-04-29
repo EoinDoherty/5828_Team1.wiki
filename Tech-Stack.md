@@ -10,6 +10,4 @@
 > 6. Testing - Pytest 
 > 7. Messaging (tentative) - Kafka/RabbitMQ 
 > 8. Build tool / dependency management - pip (backend), npm (frontend)
-> 9. Webserver - NGINX 
-> 10. Monitoring - GCP Stackdriver 
 
