@@ -1,11 +1,15 @@
 Rubric:
 
-Web application - basic form/ Reporting - The web application in our project is the front end UI where users can add, edit, delete and search for blogs. The files containing this component are
-(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
+Web application - basic form/ Reporting - The web application in our project is the front end UI where users can add, edit, delete and search for blogs. The files containing this component are[/frontend/src/Auth.js]
+(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)
+[/frontend/src/Editor.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)[/frontend/src/Home.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
 
- Data Collection - In our project we are collecting user data using text forms. We have collected data like Title, Tags, Images , Blog content and user details These data sources lay the foundation of our project as all the analysis is done on these data sources. 
+ Data Collection - In our project, we are collecting user data using text forms. We have collected data like Title, Tags, Images, Blog content and user details These data sources lay the foundation of our project as all the analysis is done on these data sources. 
 The files include  Home.js /Editor.js/ Auth.js/Auth.py/post-management.py
-(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
+[/frontend/src/Auth.js]
+(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)
+[/frontend/src/Editor.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)[/frontend/src/Home.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
+[/app/posts/post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/post_management.py)
 
 
 Data Analyzer - We have utilized the simplified text processing package “TextBlob” that enables us to perform sentiment analysis on the content written by a user in his/her post. The textblob provides a simple API to perform Natural Language processing tasks such as parts-of-speech tagging, noun phrase extraction, sentiment analysis etc. The textblob package helps calculate the polarity of sentences using which we deemed the user’s mood to be either positive, negative or neural. Code can be found at textblob.py / post-management.py
