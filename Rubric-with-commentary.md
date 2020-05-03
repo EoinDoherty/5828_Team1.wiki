@@ -30,18 +30,18 @@ This can be found in [posts/routes.py](https://github.com/EoinDoherty/5828_Team1
 
 7. Product environment - We have deployed our entire application to the Google Cloud Platform. Our deployment is done through the App Engine. The configuration can be found at [app.yaml](https://github.com/EoinDoherty/5828_Team1/blob/master/app.yaml) and [requirements.txt](https://github.com/EoinDoherty/5828_Team1/blob/master/requirements.txt).
 
-Integration tests - Simulated an end to end integration test that checks if a new username is created, allow login through JWT tokens, displays a welcome message to the new user, creating a new post, list all posts pertaining to that user, delete the post - integration.py
+8. Integration tests - Simulated an end to end integration test that checks if a new username is created, allow login through JWT tokens, displays a welcome message to the new user, creating a new post, list all posts pertaining to that user, delete the post - integration.py
 
-Using mock objects or test doubles - (https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py): tests journal entry CRUD operations including searching, tagging, and image upload; contains database mocks
+9. Using mock objects or test doubles - [test_post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py): tests journal entry CRUD operations including searching, tagging, and image upload; contains database mocks
 
 
 
-Continuous Integration -  Configured CircleCI in our github repository to facilitate continuous integration and deployment  .circleci/config.yml
+10. Continuous Integration -  Configured CircleCI in our GitHub repository to facilitate continuous integration and deployment  .circleci/config.yml
 
-Production monitoring/ Instrumenting - Elasticsearch/ Logstash/ Kibana stack to monitor the client requests coming in to our application.    logstash.conf
+11. Production monitoring/ Instrumenting - Elasticsearch/ Logstash/ Kibana stack to monitor the client requests coming into our application.    logstash.conf
 
-Acceptance test -  [/Acceptance test/acceptance.py](https://github.com/EoinDoherty/5828_Team1/blob/master/Acceptance%20test/acceptance.py): tests full stack behavior by simulating login, signup, and post manipulation. We have used selenium for performing end to end testing our application. It mocks a user performing a beta testing on the client side before accepting the product.
+12. Acceptance test -  [/Acceptance test/acceptance.py](https://github.com/EoinDoherty/5828_Team1/blob/master/Acceptance%20test/acceptance.py): tests full-stack behavior by simulating login, signup, and post manipulation. We have used selenium for performing end to end testing our application. It mocks a user performing beta testing on the client-side before accepting the product.
 
-Event Collaboration/Messaging - Our application is designed in such a way that it doesn’t require an event collaboration or a messaging queue! 
+13. Event Collaboration/Messaging - Our application is designed in such a way that it doesn’t require an event collaboration or a messaging queue! 
 
-Continuous delivery -   Configured CircleCI in our github repository to facilitate continuous integration and deployment. Automatic deployment of application is made to the Google App Engine when branches/changes are merged to Master  .circleci/config.yml
+14. Continuous delivery - Configured CircleCI in our GitHub repository to facilitate continuous integration and deployment. Automatic deployment of the application is made to the Google App Engine when branches/changes are merged to Master  .circleci/config.yml
