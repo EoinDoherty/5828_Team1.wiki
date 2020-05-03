@@ -1,4 +1,4 @@
-Rubric:
+**Rubric:**
 
 1. Web application - basic form/ Reporting - The web application in our project is the front end UI where users can add, edit, delete and search for blogs. The files containing this component are
 [frontend/src/Auth.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)<br>
