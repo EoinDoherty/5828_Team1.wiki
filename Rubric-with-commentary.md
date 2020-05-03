@@ -35,10 +35,17 @@ This can be found in [posts/routes.py](https://github.com/EoinDoherty/5828_Team1
 
 10. Continuous Integration -  Configured CircleCI in our GitHub repository to facilitate continuous integration and deployment - [/.circleci/config.yml](https://github.com/EoinDoherty/5828_Team1/blob/master/.circleci/config.yml)
 
+![CI/CD 1](https://github.com/EoinDoherty/5828_Team1/blob/master/archives/CI:CD%20-1.png)
+![CI/CD 2](https://github.com/EoinDoherty/5828_Team1/blob/master/archives/CI:CD%20-%202.png)
+
+
 11. Production monitoring/ Instrumenting - Elasticsearch/ Logstash/ Kibana stack to monitor the client requests coming into our application - [logstash.conf](https://github.com/EoinDoherty/5828_Team1/blob/master/logstash.conf)
+
+![ELK](https://github.com/EoinDoherty/5828_Team1/blob/master/archives/ELK%20-%20kibana%20output.png)
 
 12. Acceptance test -  Tests full-stack behavior by simulating login, signup, and post manipulation. We have used selenium for performing end to end testing our application. It mocks a user performing beta testing on the client-side before accepting the product : [/Acceptance test/acceptance.py](https://github.com/EoinDoherty/5828_Team1/blob/master/Acceptance%20test/acceptance.py)
 
 13. Event Collaboration/Messaging - Our application is designed in such a way that it doesn’t require an event collaboration or a messaging queue! 
 
 14. Continuous delivery - Configured CircleCI in our GitHub repository to facilitate continuous integration and deployment. Automatic deployment of the application is made to the Google App Engine when branches/changes are merged to Master : [/.circleci/config.yml](https://github.com/EoinDoherty/5828_Team1/blob/master/.circleci/config.yml)
+
