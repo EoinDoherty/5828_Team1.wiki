@@ -15,18 +15,22 @@ Rubric:
 [app/posts/post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/post_management.py)<br>
 
 
-Unit tests -  We have performed unit tests for each and every component of our project. The components involve login, user creation, database and post management. The files involving unit test are test_postmanagement.py, test_db.py , test_authentication.py, test_user.py and App.test.js
+4. Unit tests -  We have performed unit tests for each and every component of our project. The components involve login, user creation, database, and post-management. The files involving unit test are<br>
+[test_db.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/test_db.py)<br>
+[test_post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py)<br>
+[test_user.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/test_user.py)<br>
+[test_authentication.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/test_authentication.py)<br>
 
-Data Persistence/Data store - The data persistence component is done using mongodb Atlas. Mongodb atlas was relatively easy to configure and it is a fully functional cloud database that integrates well with our production environment - GCP. We have a separate connection URL to access our Mongodb atlas/Compass and we have done our configuration in files such as db.py , authetication.py , post-management.py. We have a separate config.json file that contains sensitive information of the admin privileges we used to access our database
+5. Data Persistence/Datastore - The data persistence component is done using MongoDB Atlas. MongoDB Atlas was relatively easy to configure and it is a fully functional cloud database that integrates well with our production environment - GCP. We have a separate connection URL to access our Mongodb atlas/Compass and we have done our configuration in files such as [db.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/db.py), [authentication.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/authentication.py) and [post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/post_management.py). We have a separate config.json file that contains sensitive information of the admin privileges we used to access our database
 
 
-REST APIs - In our project REST Calls are made to collect data from the users and store the data in our data persistence. In total we have made 11 API calls. Each API call performs a specific function which include functions like creating a new user, authenticating the user, creating a new blog post, editing a blog post etc. The front end application acts as a client for us.
-This can be found in post management routes.py/ authentication routes.py which acts as our server and Auth.js/ Home.js and Editor.js acts as our client.
+6. REST APIs - In our project REST Calls are made to collect data from the users and store the data in our data persistence. In total, we have made 11 API calls. Each API call performs a specific function which includes functions like creating a new user, authenticating the user, creating a new blog post, editing a blog post, etc. The front end application acts as a client for us.
+This can be found in [posts/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/routes.py) and [auth/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/routes.py)  which acts as our server. [/src/Auth.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js) and [src/Home.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js) and Editor.js act as our client.
 
 
-Product environment - We have deployed our entire application to the Google Cloud Platform. Our deployment is done through the App Engine.  app.yaml , requirements.txt
+7. Product environment - We have deployed our entire application to the Google Cloud Platform. Our deployment is done through the App Engine. The configuration can be found at [app.yaml](https://github.com/EoinDoherty/5828_Team1/blob/master/app.yaml) and [requirements.txt](https://github.com/EoinDoherty/5828_Team1/blob/master/requirements.txt).
 
-Integration tests - Simulated an end to end integration test that checks if a new username is created, allows login through JWT tokens, displays welcome message to the new user, creating a new post, list all posts pertaining to that user, delete the post - integration.py
+Integration tests - Simulated an end to end integration test that checks if a new username is created, allow login through JWT tokens, displays a welcome message to the new user, creating a new post, list all posts pertaining to that user, delete the post - integration.py
 
 Using mock objects or test doubles - (https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py): tests journal entry CRUD operations including searching, tagging, and image upload; contains database mocks
 
