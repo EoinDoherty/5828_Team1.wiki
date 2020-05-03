@@ -27,4 +27,4 @@ Our project is to design a digital journaling/blogging system that allows users 
 [Stories Tracker](https://app.gitkraken.com/glo/board/XlhOgI9kOQAR7dKD)
 
 ## Presentation Slides
-[]()
+[Presentation Slides](https://github.com/EoinDoherty/5828_Team1/blob/master/archives/Software%20Engineering%20Presentation.pdf)
