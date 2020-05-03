@@ -1,0 +1,39 @@
+Rubric:
+
+Web application - basic form/ Reporting - The web application in our project is the front end UI where users can add, edit, delete and search for blogs. The files containing this component are
+(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
+
+ Data Collection - In our project we are collecting user data using text forms. We have collected data like Title, Tags, Images , Blog content and user details These data sources lay the foundation of our project as all the analysis is done on these data sources. 
+The files include  Home.js /Editor.js/ Auth.js/Auth.py/post-management.py
+(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js)(https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js)
+
+
+Data Analyzer - We have utilized the simplified text processing package “TextBlob” that enables us to perform sentiment analysis on the content written by a user in his/her post. The textblob provides a simple API to perform Natural Language processing tasks such as parts-of-speech tagging, noun phrase extraction, sentiment analysis etc. The textblob package helps calculate the polarity of sentences using which we deemed the user’s mood to be either positive, negative or neural. Code can be found at textblob.py / post-management.py
+
+
+Unit tests -  We have performed unit tests for each and every component of our project. The components involve login, user creation, database and post management. The files involving unit test are test_postmanagement.py, test_db.py , test_authentication.py, test_user.py and App.test.js
+
+Data Persistence/Data store - The data persistence component is done using mongodb Atlas. Mongodb atlas was relatively easy to configure and it is a fully functional cloud database that integrates well with our production environment - GCP. We have a separate connection URL to access our Mongodb atlas/Compass and we have done our configuration in files such as db.py , authetication.py , post-management.py. We have a separate config.json file that contains sensitive information of the admin privileges we used to access our database
+
+
+REST APIs - In our project REST Calls are made to collect data from the users and store the data in our data persistence. In total we have made 11 API calls. Each API call performs a specific function which include functions like creating a new user, authenticating the user, creating a new blog post, editing a blog post etc. The front end application acts as a client for us.
+This can be found in post management routes.py/ authentication routes.py which acts as our server and Auth.js/ Home.js and Editor.js acts as our client.
+
+
+Product environment - We have deployed our entire application to the Google Cloud Platform. Our deployment is done through the App Engine.  app.yaml , requirements.txt
+
+Integration tests - Simulated an end to end integration test that checks if a new username is created, allows login through JWT tokens, displays welcome message to the new user, creating a new post, list all posts pertaining to that user, delete the post - integration.py
+
+Using mock objects or test doubles - (https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py): tests journal entry CRUD operations including searching, tagging, and image upload; contains database mocks
+
+
+
+Continuous Integration -  Configured CircleCI in our github repository to facilitate continuous integration and deployment  .circleci/config.yml
+
+Production monitoring/ Instrumenting - Elasticsearch/ Logstash/ Kibana stack to monitor the client requests coming in to our application.    logstash.conf
+
+Acceptance test -  [/Acceptance test/acceptance.py](https://github.com/EoinDoherty/5828_Team1/blob/master/Acceptance%20test/acceptance.py): tests full stack behavior by simulating login, signup, and post manipulation. We have used selenium for performing end to end testing our application. It mocks a user performing a beta testing on the client side before accepting the product.
+
+Event Collaboration/Messaging - Our application is designed in such a way that it doesn’t require an event collaboration or a messaging queue! 
+
+Continuous delivery -   Configured CircleCI in our github repository to facilitate continuous integration and deployment. Automatic deployment of application is made to the Google App Engine when branches/changes are merged to Master  .circleci/config.yml
