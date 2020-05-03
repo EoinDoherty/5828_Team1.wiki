@@ -19,3 +19,12 @@ Our project is to design a digital journaling/blogging system that allows users 
 
 ## GitHub Repository
 [GitHub Link](https://github.com/EoinDoherty/5828_Team1)
+
+## Deployment
+[Deployment on Google App Engine](https://team1project.appspot.com/)
+
+## Tracker
+[Stories Tracker](https://app.gitkraken.com/glo/board/XlhOgI9kOQAR7dKD)
+
+## Presentation Slides
+[]()
