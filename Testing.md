@@ -3,6 +3,13 @@ Our unit tests are written using pytest. CircleCI runs our test suite on every p
 ## Structure
 All tests are placed in the same directory as the code they test. This makes it easier to mock imports. The following is a listing of the various testing files in our repo.
 
+### Unit Tests
 * [/app/auth/test_authentication.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/test_authentication.py): tests login and signup functionality; contains database mocks
 * [/app/auth/test_user.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/test_user.py): tests the creating a user object from a database record
 * [/app/posts/post_management.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/test_post_management.py): tests journal entry CRUD operations including searching, tagging, and image upload; contains database mocks
+
+### Integration Tests
+* [integration_test.py](https://github.com/EoinDoherty/5828_Team1/blob/master/integration_test.py): tests API endpoints for login, signup, and post manipulation. These tests do not mock the database, so they will take longer to run but are more thorough/realistic.
+
+### Acceptance Tests
+* [/Acceptance test/acceptance.py](https://github.com/EoinDoherty/5828_Team1/blob/master/Acceptance%20test/acceptance.py): tests full stack behavior by simulating login, signup, and post manipulation.
