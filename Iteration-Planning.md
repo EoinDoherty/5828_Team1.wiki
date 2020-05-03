@@ -6,7 +6,7 @@ Contributors should run both test suites before pushing their code. Once code is
 
 ## All Iterations
 
-![Project burndown chart](https://i.imgur.com/MtgagK4.png)
+![Project burndown chart](https://i.imgur.com/Yv9BeWk.png)
 
 For each (weekly) iteration, we would like to have a velocity of 20. We estimate that we could finish the project in 6 iterations given this weekly velocity. The projected velocity of each iteration depends on the velocity of the previous iteration.
 
@@ -82,3 +82,15 @@ Required number of iterations: 0
 
 ![Iteration 7 burdown chart](https://i.imgur.com/ITRcoL3.png)
 **Progress:** The website now supports image upload and post tagging. Users can also search for posts using keywords in the post title or body. Clicking on a tag will open up a search screen showing other posts made by the user containing the same tag. Styling improvements were also made to the frontend. All tests are passing.
+
+## Iteration 8
+
+Projected Velocity: 22
+
+Actual Velocity: 14
+
+Required number of iterations: 0
+
+![Iteration 8 burdown chart](https://i.imgur.com/BmnlqBU.png)
+
+**Progress:** We put the finishing touches on the project by adding integration and acceptance tests (see the [testing page](https://github.com/EoinDoherty/5828_Team1/wiki/Testing) for more information). We also added sentiment analysis to the backend. Each new post will be analyzed and tagged as either positive, negative, or neutral. The sentiment of the post is then added as a tag which is viewable and deletable from the frontend. All tests are passing.
