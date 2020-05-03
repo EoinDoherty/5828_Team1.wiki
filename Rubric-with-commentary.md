@@ -25,7 +25,7 @@ Rubric:
 
 
 6. REST APIs - In our project REST Calls are made to collect data from the users and store the data in our data persistence. In total, we have made 11 API calls. Each API call performs a specific function which includes functions like creating a new user, authenticating the user, creating a new blog post, editing a blog post, etc. The front end application acts as a client for us.
-This can be found in [posts/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/routes.py) and [auth/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/routes.py)  which acts as our server. [/src/Auth.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js) and [src/Home.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js) and Editor.js act as our client.
+This can be found in [posts/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/posts/routes.py) and [auth/routes.py](https://github.com/EoinDoherty/5828_Team1/blob/master/app/auth/routes.py)  which acts as our server. [/src/Auth.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Auth.js),[src/Home.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Home.js) and [src/Editor.js](https://github.com/EoinDoherty/5828_Team1/blob/master/frontend/src/Editor.js) act as our client.
 
 
 7. Product environment - We have deployed our entire application to the Google Cloud Platform. Our deployment is done through the App Engine. The configuration can be found at [app.yaml](https://github.com/EoinDoherty/5828_Team1/blob/master/app.yaml) and [requirements.txt](https://github.com/EoinDoherty/5828_Team1/blob/master/requirements.txt).
