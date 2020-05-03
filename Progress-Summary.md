@@ -20,3 +20,6 @@ The backend now has endpoints for creating, reading, updating, and deleting user
 
 ## Iteration 7
 The website now supports image upload and post tagging. Users can also search for posts using keywords in the post title or body. Clicking on a tag will open up a search screen showing other posts made by the user containing the same tag. Styling improvements were also made to the frontend. All tests are passing.
+
+## Iteration 8
+We put the finishing touches on the project by adding integration and acceptance tests (see the [testing page](https://github.com/EoinDoherty/5828_Team1/wiki/Testing) for more information). We also added sentiment analysis to the backend. Each new post will be analyzed and tagged as either positive, negative, or neutral. The sentiment of the post is then added as a tag which is viewable and deletable from the frontend. All tests are passing.
